@@ -382,5 +382,43 @@ window.RECIPES = [
       "Roll out the fondant, cut a cloud shape, and press it onto the side of the cake. Use the black and orange writing icing to add an AWS-inspired decoration."
     ],
     "contributor": "Community contribution"
+  },
+  {
+    "id": "tres-leches-cake",
+    "title": "Tres leches cake",
+    "category": "cake",
+    "description": "A light vanilla sponge soaked in three milks and topped with softly whipped cream.",
+    "minutes": 360,
+    "yieldLabel": "12 slices",
+    "art": "layer-cake",
+    "tone": "yellow",
+    "tags": [
+      "Contains gluten",
+      "Contains dairy and eggs",
+      "High in sugar"
+    ],
+    "ingredients": [
+      "150 g all-purpose flour",
+      "1½ tsp baking powder",
+      "¼ tsp salt",
+      "5 large eggs, separated",
+      "200 g granulated sugar, divided",
+      "80 ml whole milk, for the sponge",
+      "1 tsp vanilla extract",
+      "397 g sweetened condensed milk",
+      "354 ml evaporated milk",
+      "240 ml whole milk, for the soak",
+      "240 ml cold heavy cream",
+      "20 g powdered sugar"
+    ],
+    "steps": [
+      "Heat the oven to 175°C / 350°F. Grease a 23 x 33 cm / 9 x 13-inch baking dish.",
+      "Whisk the flour, baking powder, and salt. Beat the egg yolks with 150 g of the granulated sugar until pale and thick, then mix in the 80 ml milk and vanilla. Fold in the flour mixture.",
+      "In a clean bowl, beat the egg whites to soft peaks. Gradually beat in the remaining 50 g granulated sugar until glossy peaks form, then gently fold into the batter.",
+      "Spread the batter in the dish and bake for 25–30 minutes, until golden and a skewer inserted in the center comes out clean. Cool completely in the dish, about 30 minutes.",
+      "Whisk together the condensed milk, evaporated milk, and 240 ml whole milk. Pierce the cooled cake all over with a fork, then slowly pour the milk mixture over it. Cover and refrigerate for at least 4 hours so the cake absorbs the milk.",
+      "Whip the cold cream with the powdered sugar to soft peaks. Spread over the chilled cake, slice, and serve. Keep leftovers refrigerated."
+    ],
+    "contributor": "Community contribution"
   }
 ];
